@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simpel Outdoor — Rental Peralatan Hiking</title>
+  <style>
+    :root{
+      --accent:#229b95;
+      --muted:#000000;
+      --card:#ffffff;
+      --bg:#f4f6fb;
+      --shadow: 0 6px 18px rgba(15,22,39,0.08);
+      font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    body{margin:0;background:var(--bg);color:#0b1220;line-height:1.5}
+    header{background:linear-gradient(90deg,var(--accent),#228b95);color:#fff;padding:28px 20px}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .brand{display:flex;gap:16px;align-items:center}
+    .brand h1{margin:0;font-size:20px}
+    .hero{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .hero .left{flex:1;min-width:280px}
+    .hero h2{margin:8px 0 12px;font-size:28px}
+    .hero p{color:var(--muted);margin:0 0 16px}
+    .btn{display:inline-block;padding:10px 16px;background:#fff;color:var(--accent);border-radius:10px;text-decoration:none;font-weight:600;box-shadow:var(--shadow)}
+    .address{font-size:14px;color:#fff;opacity:0.95}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:20px}
+    .card{background:var(--card);border-radius:12px;padding:14px;box-shadow:var(--shadow)}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+    .price{font-weight:700;color:var(--accent);margin-top:8px}
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:10px;border-bottom:1px solid #eef2f7;text-align:left}
+    th{background:#fbfdff;font-weight:700}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+    .gallery img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+    footer{padding:20px 0;text-align:center;color:var(--muted);font-size:14px}
+    .contact{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+    .form input, .form textarea{width:100%;padding:10px;border:1px solid #e6eef8;border-radius:8px}
+    .form .col{flex:1;min-width:220px}
+    .flex{display:flex;gap:12px;align-items:center}
+    @media (max-width:640px){ .hero h2{font-size:22px} .brand h1{font-size:16px} .hero{padding-bottom:8px} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div style="width:56px;height:56px;background:#fff;border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--accent);font-weight:700">SO</div>
+        <div>
+          <h1>Simpel Outdoor — Rental Peralatan Hiking</h1>
+          <div class="address">Jl. Limau Manis Pasar 13 Gg Keripik, Simpel Outdoor</div>
+        </div>
+      </div>
+      <div class="hero" style="margin-top:16px">
+        <div class="left">
+          <h2>Peralatan untuk Hiking</h2>
+          <p>Kami percaya setiap pendaki punya cerita. Karena itu, kami hadir untuk memudahkan perjalananmu menyediakan perlengkapan gunung berkualitas tanpa harus membeli semuanya. Dari carrier pertama hingga tenda terakhir, kami ingin jadi bagian dari kisah petualanganmu.</p>
+          <a class="btn" href="#contact">Pesan / Tanyakan</a>
+        </div>
+        <div style="min-width:280px">
+          <div style="background:#fff;padding:12px;border-radius:12px;box-shadow:var(--shadow)">
+            <strong>Jam Operasional</strong>
+            <p style="margin:6px 0 0;color:var(--muted)">Senin–Sabtu, 09:00–17:00</p>
+            <p style="margin:6px 0 0;color:var(--muted)"><strong>Kontak:</strong> +62 812-3456-7890</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="margin-top:20px">
+    <section>
+      <h3 style="margin:0 0 10px">Peralatan Populer</h3>
+      <div class="grid">
+        <!-- CARD: Laptop -->
+        <div class="card">
+          <img src="img8.jpg" alt="Tenda (placeholder)">
+          <h4> Tenda — Unit per hari</h4>
+          <div class="price">Rp 75.000 / hari</div>
+          <p style="color:var(--muted);margin:8px 0 0">Cocok untuk pendaki yang bermalam.</p>
+        </div>
+
+        <!-- CARD: Router -->
+        <div class="card">
+          <img src="img4.jpg" alt="Matras (placeholder)">
+          <h4>Matras — Unit per hari</h4>
+          <div class="price">Rp 5.000 / hari</div>
+          <p style="color:var(--muted);margin:8px 0 0">Untuk alas tenda berkapasitas 2 orang.</p>
+        </div>
+
+        <!-- CARD: Switch -->
+        <div class="card">
+          <img src="img7.jpg" alt="Kompor Portable(placeholder)">
+          <h4>Kompor Portable — Unit per hari</h4>
+          <div class="price">Rp 15.000 / hari</div>
+          <p style="color:var(--muted);margin:8px 0 0">Mudah digunakan untuk memasak di area hiking.</p>
+        </div>
+
+        <!-- CARD: Raspberry Pi Kit -->
+        <div class="card">
+          <img src="img6.jpg" alt="Sleeping Bag (placeholder)">
+          <h4>Sleeping Bag — Unit per hari</h4>
+          <div class="price">Rp 50.000 / hari</div>
+          <p style="color:var(--muted);margin:8px 0 0">Cocok digunakan untuk tidur di perkemehan.</p>
+        </div>
+
+        <!-- CARD: Projector -->
+        <div class="card">
+          <img src="img3.jpg" alt="Carier (placeholder)">
+          <h4>Carrier — Unit per hari</h4>
+          <div class="price">Rp 20.000 / hari</div>
+          <p style="color:var(--muted);margin:8px 0 0">Untuk menyimpan barang anda.</p>
+        </div>
+
+        <!-- CARD: Monitor -->
+        <div class="card">
+          <img src="img5.jpg" alt="Sepatu Hiking (placeholder)">
+          <h4>Sepatu Hiking — Unit per hari</h4>
+          <div class="price">Rp 40.000 / hari</div>
+          <p style="color:var(--muted);margin:8px 0 0">Untuk melindungi kaki selama hiking.</p>
+        </div>
+
+        <!-- CARD: Monitor -->
+        <div class="card">
+          <img src="img2.jpg" alt="Cooking Set (placeholder)">
+          <h4>Cooking set — Unit per hari</h4>
+          <div class="price">Rp 40.000 / hari</div>
+          <p style="color:var(--muted);margin:8px 0 0">Untuk alat memasak.</p>
+        </div>
+
+        <!-- CARD: Monitor -->
+        <div class="card">
+          <img src="img1.jpg" alt="Sepatu Hiking (placeholder)">
+          <h4>Sepatu Hiking — Unit per hari</h4>
+          <div class="price">Rp 40.000 / hari</div>
+          <p style="color:var(--muted);margin:8px 0 0">Untuk melindungi kaki selama hiking.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:28px">
+      <h3>Daftar Peralatan & Harga (contoh)</h3>
+      <table>
+        <thead><tr><th>Peralatan</th><th>Satuan</th><th>Harga (per hari)</th></tr></thead>
+        <tbody>
+          <tr><td>Tenda 4/5 Org(Free 2 Matras)</td><td>per unit</td><td>Rp 60.000</td></tr>
+          <tr><td>Tenda 4/5 Frame Aloy(Free 2 Matras)</td><td>per unit</td><td>Rp 75.000</td></tr>
+          <tr><td>Carrier 60L</td><td>per unit</td><td>Rp 25.000</td></tr>
+          <tr><td>Carrier 45L</td><td>per unit</td><td>Rp 20.000</td></tr>
+          <tr><td>Kompor Portable</td><td>per unit</td><td>Rp 15.000</td></tr>
+          <tr><td>Nesting</td><td>per unit</td><td>Rp 15.000</td></tr>
+          <tr><td>Sleeping Bag</td><td>per unit</td><td>Rp 10.000</td></tr>
+          <tr><td>Flysheet</td><td>per set</td><td>Rp 10.000</td></tr>
+        </tbody>
+      </table>
+      <p style="color:var(--muted);font-size:13px;margin-top:8px">Catatan: Semua penggunaan perlengkapan camping hanya untuk pendaki yang ingin ngecamp. Penyewaan tidak diperuntukkan untuk tindakan merugikan pihak lain.</p>
+    </section>
+
+    <section style="margin-top:28px">
+      <h3>Galeri Peralatan</h3>
+      <div class="gallery">
+        <img src="img5.jpg" alt="Sepatu (placeholder)">
+        <img src="img1.jpg" alt="Router (placeholder)">
+        <img src="img3.jpg" alt="Switch (placeholder)">
+        <img src="img4.jpg" alt="Raspberry Pi (placeholder)">
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <h3>Pesan / Kontak</h3>
+      <div class="card" style="display:flex;gap:18px;flex-wrap:wrap">
+        <div style="flex:1;min-width:280px">
+          <strong>Alamat</strong>
+          <p style="margin:6px 0">Jl. Limau Manis Pasar 13 Gg Keripik, Simpel Outdoor</p>
+          <strong>Telepon</strong>
+          <p style="margin:6px 0">+62 812-3456-7890</p>
+          <strong>Email</strong>
+          <p style="margin:6px 0">info@simpel-outdoor.id</p>
+        </div>
+        <div style="flex:1;min-width:280px">
+          <form class="form" onsubmit="event.preventDefault(); alert('Terima kasih! Pesanan Anda telah dikonfirmasi.');">
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <div class="col"><input type="text" placeholder="Nama" required></div>
+              <div class="col"><input type="tel" placeholder="No. Telepon / WhatsApp" required></div>
+            </div>
+            <div style="margin-top:8px"><input type="email" placeholder="Email (opsional)"></div>
+            <div style="margin-top:8px"><textarea rows="4" placeholder="Peralatan yang ingin disewa, tanggal, dan catatan lain"></textarea></div>
+            <div style="margin-top:8px"><button class="btn" type="submit">Kirim Pesanan</button></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <small>&copy; 2025 Simpel Outdoor — Rental Peralatan Hiking. Semua harus sesuai penyewaan dan digunakan untuk ngecamp.</small>
+    </div>
+  </footer>
+
+</body>
+</html>
